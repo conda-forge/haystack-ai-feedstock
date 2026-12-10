@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: haystack-ai
-  version: 3.5.0
+  version: "3.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/haystack_ai-${{ version }}.tar.gz
-  sha256: afa27213cfa06ddf2283d06cf98e0c66c1f9500ba30196cf67c5b37612d22df5
+  sha256: b4afa30e7549801096fd36f8b8ddae5eba8305b5926aa34c2aa1d65fdf1cf6dd
 
 build:
   number: 0
